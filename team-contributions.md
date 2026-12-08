@@ -3,7 +3,7 @@
 | Team member | GitHub username | Contribution |
 |---|---|---|
 | Rawan Mohamed Abdelaleim | `2Rawanmohamed` | Created the repository structure and wrote the problem statement in `README.md`. |
-| Jana Amr Ali Ahmed | `janaalkelani` | Added the proposed idea, target users, and benefits to `README.md`. |
+| Jana Amr Ali Ahmed | `janaalkelani-afk` | Added the proposed idea, target users, and benefits to `README.md`. |
 
 ## Collaboration Evidence
 
