@@ -26,6 +26,6 @@ This repository is a GitHub collaboration practice project. It describes the ide
 
 ## Team
 - **Rawan Mohamed Abdelaleim** (`2Rawanmohamed`)
-- **Jana Amr Ali Ahmed** (`janaalkelani`)
+- **Jana Amr Ali Ahmed** (`janaalkelani-afk`)
 
 See [`team-contributions.md`](team-contributions.md) for the team members and contributions.
