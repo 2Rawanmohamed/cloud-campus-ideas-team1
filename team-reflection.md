@@ -1,0 +1,3 @@
+# Team Reflection
+
+Working on this project helped us understand how GitHub supports collaboration, not just file storage. We learned that Issues help divide a project into small tasks and that branches allow each team member to work safely. Creating commits helped us record meaningful checkpoints instead of using vague file names. Pull Requests were useful because a teammate could review a change before it was merged into the main branch. The easiest step was writing the README, while creating and reviewing Pull Requests required the most attention. Overall, we learned how to organise a small team project using a clear GitHub workflow.
